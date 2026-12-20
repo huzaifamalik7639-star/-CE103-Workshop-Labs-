@@ -1,0 +1,11 @@
+clc;
+clear;
+close all;
+months = {'January','February','March','April','May','June'};
+consumption = [320 280 350 400 450 500];
+bar(consumption);
+title('Monthly Electricity Consumption');
+xlabel('Months');
+ylabel('Consumption (kWh)');
+set(gca,'XTickLabel',months);
+grid on;
