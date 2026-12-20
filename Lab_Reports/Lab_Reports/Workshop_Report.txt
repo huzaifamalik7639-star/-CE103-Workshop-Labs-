@@ -2,3 +2,5 @@ CE103 Workshop Lab Report
 Name: Huzaifa Rizwan
 Program: Computer Engineering
 This folder contains workshop lab reports.
+Status: Updated successfully.
+This file was edited as part of Task 4.
